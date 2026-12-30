@@ -1,0 +1,54 @@
+*{box-sizing:border-box}
+body{margin:0;background:#eeebfa;color:#251e40;font:15px/1.75 "PingFang SC","Microsoft YaHei",sans-serif}
+main{background:#fff;max-width:820px;margin:32px auto;padding:42px 52px 36px;border-radius:24px;box-shadow:0 12px 48px #30226112}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:2px solid;padding-bottom:14px}
+header b{font-size:17px;display:flex;align-items:center;gap:8px}
+header svg{width:32px}
+header span,footer,small{font-size:13px;color:#5b556f}
+h1,h2,h3,p,ol,figure{margin:0}
+h1{font-size:33px;letter-spacing:-1px;line-height:1.35;margin:24px 0 10px}
+h2{font-size:19px;line-height:1.5;margin:20px 0 5px}
+p,li{color:#453e5c}
+p+p{margin-top:7px}
+strong{color:#302550}
+a{color:#5335be;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #5635ce;outline-offset:3px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:21px 0 6px}
+figure{font-weight:bold;line-height:1.4;position:relative}
+figure svg{display:block;width:100%;height:86px;border:1.6px solid #251e40;border-radius:16px;margin-bottom:9px;padding:6px;background:#ffe59b}
+figure:nth-child(2) svg{background:#a6efdc}
+figure:nth-child(3) svg{background:#ffc2d5}
+figure:nth-child(4) svg{background:#c6bbff}
+figure small{font-weight:400;display:block;margin-top:3px}
+ol{padding-left:1.55em}
+li{padding:2px 0}
+li::marker{font-weight:bold;color:#6240c9}
+aside{background:#f3f0ff;padding:15px 20px;margin:21px 0;border-radius:16px}
+aside h2{margin:0 0 5px}
+footer{border-top:1px solid #dad4ed;margin-top:22px;padding-top:14px}
+table{font-size:14px;width:100%;border-collapse:collapse;text-align:left;margin:10px 0}
+th,td{padding:9px;vertical-align:top;border-bottom:1px solid #ded9ea}
+th{background:#efebfa}
+td:first-child{white-space:nowrap;font-weight:700}
+td:last-child{width:36%}
+@media screen and (max-width:700px){
+  main{padding:24px 18px;margin:0;border-radius:0}
+  h1{font-size:27px}
+  .flow{grid-template-columns:1fr 1fr}
+  thead{display:none}
+  table,tbody,tr,td{display:block}
+  td,td:last-child{width:100%;padding:3px 0;border:none}
+  td:first-child{margin-top:10px;color:#5439ac}
+  td:last-child{padding-bottom:9px;border-bottom:1px solid #ded9ea}
+}
+@page{size:A4;margin:14mm 15mm}
+@media print{
+  body{background:white;font-size:10pt;line-height:1.65;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  main{margin:0;padding:0;box-shadow:none}
+  h1{font-size:21pt}
+  h2{font-size:13pt;margin-top:15px}
+  table{font-size:9.5pt}
+  footer a.local{display:none}
+  a{color:#443199}
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>玩点 · 设计说明与使用指南</title>
+  <link rel="stylesheet" href="notes.css">
+</head>
+<body>
+<main>
+  <header><b id="mark">玩点</b><span>设计测试 A 题　/　移动端内容发现</span></header>
+  <h1>让新用户选出第一款想玩的内容</h1>
+  <p>第一次打开平台，用户可能只有几分钟空闲，也说不出喜欢什么。面对几十个陌生图标，先帮他回答两个问题。<strong>点进去能做什么？现在有时间玩吗？</strong></p>
+  <div class="flow">
+    <figure>选兴趣<small>多选或直接跳过</small></figure>
+    <figure>逛发现<small>看玩法、时长和理由</small></figure>
+    <figure>看详情<small>两步了解如何上手</small></figure>
+    <figure>模拟开始<small>确认选择，继续探索</small></figure>
+  </div>
+  <h2>从竞品到玩点</h2>
+  <p>依据题主提供的实看记录，借鉴 <a href="https://www.taptap.cn/">TapTap</a> 的热点大图、编辑推荐与个性化分区，以及封面、名称和简述的阅读顺序。参考 <a href="https://play.google.com/store/games?device=phone">Google Play 手机游戏页</a> 的游戏与应用入口、专题和热门分类，用类型标识、热度筛选帮助缩小选择范围。</p>
+  <p>六款示例共用一张列表，避免不同专题反复展示同一款。原创掌机带着「先试这款」出现在首张大图，其余横卡留足简介和反馈空间，代价是同屏数量减少。每款都写明时间和入选原因，反馈后首推也会变化。</p>
+  <h2>排序怎样回应选择</h2>
+  <p>先排除已隐藏内容，再按全部、热门或小众筛选。主类型命中优先，其次为相关玩法，其他作品最后。跳过时同组展示。从热门开始，同组尽量接着上一款交替热度，一类用完补另一类，同类保持样例原序。</p>
+  <p>「不喜欢这款」和「已玩过」只隐藏单款。「少看此类」把含该主类型标签的全部作品移到末组，组内沿用兴趣和热度规则，仍可浏览。例如少看休闲解压，果冻、猫咪和明信片都会后排，不占首推大图。</p>
+  <aside>
+    <h2>如何体验</h2>
+    <ol>
+      <li>保留文件夹结构，双击 <b>index.html</b> 即可离线打开。选择兴趣或跳过，点卡片进入详情，再点「模拟开始」。</li>
+      <li>返回发现页调整「偏好」。点「不感兴趣」选择原因，立即撤销或到「我的反馈」恢复。分类空时可切换，全部隐藏后可一键恢复。</li>
+      <li>键盘用 Tab 或 Shift + Tab 移动焦点，Enter 或空格确认。Esc 先关弹窗或提示，再返回上页。刷新可重新体验首次进入。</li>
+    </ol>
+  </aside>
+  <h2>演示边界与验证</h2>
+  <p>五款小游戏与一款应用、时长和热度均为虚构，仅在本页内存模拟排序与开始。无账号、真实推荐、评分、游戏运行或埋点。后续对比等大卡片与首推大图，观察首次模拟开始用时中位数、首访完成率、小众详情访问占比和误隐藏恢复成功率。</p>
+  <footer><span>玩点 · 独立概念设计</span><a class="local" href="品牌调研.html">阅读品牌调研</a><a class="local" href="index.html">打开原型</a></footer>
+</main>
+<script src="art.js"></script>
+<script>
+  document.querySelector('#mark').insertAdjacentHTML('afterbegin',art.logo);
+  const images=[art.sticker(0),art.sticker(1),art.sticker(3),art.mascot];
+  document.querySelectorAll('figure').forEach((el,i)=>el.insertAdjacentHTML('afterbegin',images[i]));
+</script>
+</body>
+</html>
